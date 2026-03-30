@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/contato.css">
+</head>
+
+<body>
+    <header>
+        <div class="conteudo-header">
+            <a href="index.html">
+                <h1>Raizes dos Games</h1>
+            </a>
+            <nav id="nav-topo">
+                <ul>
+                    <li>
+                        <a href="index.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="historias.html">Historias</a>
+                    </li>
+                    <li>
+                        <a href="curiosidades.html">Curiosidades</a>
+                    </li>
+                    <li>
+                        <a href="galeria.html">Galeria</a>
+                    </li>
+                    <li>
+                        <a href="contato.html">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            <div id="menu-hamburger">
+                <div class="barra-1"></div>
+                <div class="barra-2"></div>
+                <div class="barra-3"></div>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="conteudo-main">
+            <h1>Raízes dos Games</h1>
+            <div class="form-container">
+                <section class="formulario">
+                    <h2>Formulário de contato</h2>
+                    <form id="formulario-contato" action="">
+                        <div class="input-box">
+                            <label for="nome-completo">Nome completo</label>
+                            <input type="text" name="nome-completo" id="nome-completo" placeholder="Zeca da Silva">
+                        </div>
+                        <div class="input-box">
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" placeholder="email@email.com">
+                        </div>
+                        <div class="input-box">
+                            <label for="telefone">Telefone</label>
+                            <input type="text" name="telefone" id="telefone">
+                        </div>
+                        <div class="input-box">
+                            <label for="assunto">Assunto</label>
+                            <textarea name="assunto" id="assunto"></textarea>
+                        </div>
+                        <div class="input-box">
+                            <button type="submit">Enviar</button>
+                        </div>
+                    </form>
+                </section>
+
+
+                <section class="menu-lateral">
+                    <input type="search" placeholder="Pesquisar">
+                    <nav id="nav-lateral">
+                        <h3 id="btn-menu-lateral">Menu</h3>
+                        <ul>
+                            <li>
+                                <a href="lancamentos.html">Lançamentos</a>
+                            </li>
+                            <li>
+                                <a href="top5.html">Top 5 jogos</a>
+                            </li>
+                            <li>
+                                <a href="contato.html">Contato</a>
+                            </li>
+                            <li>
+                                <a href="sobre.html">Sobre mim</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="conteudo-footer">
+            <p>Raízes dos Games</p>
+            <p>&copy Todos os direitos reservados</p>
+            <p>By Jéferson Silva</p>
+        </div>
+    </footer>
+    <script src="scripts/menu-responsivo.js"></script>
+</body>
+
+</html>
